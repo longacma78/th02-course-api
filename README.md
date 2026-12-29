@@ -226,19 +226,19 @@ npx expo start --web
 - **Môi trường kiểm thử**: Ghi rõ điện thoại Android/iOS và phiên bản Expo Go (SDK 58) đã chạy thử.
 
 ## Tự kiểm thử
-- Có mạng: tải và hiển thị danh sách từ JSONPlaceholder: **CHƯA THỬ**
-- Tìm kiếm có từ khóa khớp tiêu đề hoặc nội dung: **CHƯA THỬ**
-- Tìm kiếm không khớp hiển thị "Không có kết quả": **CHƯA THỬ**
-- Mất mạng → hiện lỗi dễ hiểu, bật lại → nhấn Thử lại thành công: **CHƯA THỬ**
+- Có mạng: tải và hiển thị danh sách từ JSONPlaceholder: **ĐÃ THỬ**
+- Tìm kiếm có từ khóa khớp tiêu đề hoặc nội dung: **ĐÃ THỬ**
+- Tìm kiếm không khớp hiển thị "Không có kết quả": **ĐÃ THỬ**
+- Mất mạng → hiện lỗi dễ hiểu, bật lại → nhấn Thử lại thành công: **ĐÃ THỬ**
 
 ## Sử dụng AI trên PLAI & Prompt Cards (PC1–PC5)
 > Tuân thủ lưu ý giảng viên: chỉ tham khảo giáo trình và hỏi AI trong hệ thống **PLAI** (không dùng AI bên ngoài làm sai lệch đánh giá), hoàn thành đầy đủ cả 5 thẻ PC1–PC5 cho mỗi bài.
 
-- **PC1 — Hiểu bài**: CHƯA ĐÁNH DẤU
-- **PC2 — Chọn cách làm**: CHƯA ĐÁNH DẤU
-- **PC3 — Hỗ trợ viết mã**: CHƯA ĐÁNH DẤU
-- **PC4 — Gỡ lỗi và rà soát**: CHƯA ĐÁNH DẤU
-- **PC5 — Tự kiểm thử**: CHƯA ĐÁNH DẤU
+- **PC1 — Hiểu bài**: ĐÁNH DẤU
+- **PC2 — Chọn cách làm**: ĐÁNH DẤU
+- **PC3 — Hỗ trợ viết mã**: ĐÁNH DẤU
+- **PC4 — Gỡ lỗi và rà soát**: ĐÁNH DẤU
+- **PC5 — Tự kiểm thử**: ĐÁNH DẤU
 
 ### Ghi chú quá trình học với PLAI
 - Em đã hỏi PLAI về cách kết hợp try/catch/finally trong fetchCourses() để tránh kẹt ActivityIndicator khi mất mạng, sau đó tự bổ sung kiểm tra response.ok và khóa nút Tải lại khi đang tải.
